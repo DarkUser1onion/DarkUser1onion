@@ -1,31 +1,77 @@
-<h1 align="center">Hi 👋, I'm Whoami I build my own distro, patch the kernel, tweak firmware, and play Cyberpunk 2077 on the same machine.</h1>
-<h3 align="center">C++ / C# developer by day, kernel patcher by night. Gentoo isn't just a distro — it's a way of life.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=darkuser1onion&label=Profile%20views&color=0e75b6&style=flat" alt="darkuser1onion" /> </p>
-
-
-- 🔭 I’m currently working on [**My own Gentoo-based distribution**](https://github.com/DarkUser1onion/linux-gentoo-bore)
-
-- 🌱 I’m currently learning **- LLVM/Clang internals - UEFI/BIOS reverse engineering - Kernel patching for custom hardware**
-
-- 💬 Ask me about **- Building Gentoo from scratch - BORE, Gentoo patchset, PDS schedulers - Why `-O3 -march=native` is just the beginning**
-
-- 📫 How to reach me **issues in my repos**
-
-- ⚡ Fun fact **I recompile my kernel before playing Metro Exodus. And yes, Cyberpunk 2077 runs more stable on my custom Gentoo than on my neighbor's Windows.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://discord.gg/dark_user1.onion" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="dark_user1.onion" height="30" width="40" /></a>
-<a href="https://t.me/linux_x64" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Telegram_logo.svg/1280px-Telegram_logo.svg.png?utm_source=ru.wikiquote.org&utm_campaign=index&utm_content=thumbnail" alt="linux_x64" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:080D16,50:164E63,100:0891B2&height=220&section=header&text=WHOAMI&fontSize=82&fontColor=E0F2FE&animation=fadeIn&fontAlignY=42&desc=SYSTEM%20OVERDRIVE&descSize=20&descAlignY=65" width="100%" alt="Whoami"/>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2500&pause=800&color=67E8F9&center=true&vCenter=true&width=650&lines=Gentoo+is+not+a+phase.;Defaults+are+the+enemy.;Kernel+goes+brrr.;More+FPS.+Less+bullshit." alt="Typing SVG"/>
+</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> 
+<p align="center">
+  <b>Gentoo enthusiast · Linux tinkerer · Performance freak</b>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=darkuser1onion&show_icons=true&locale=en&layout=compact" alt="darkuser1onion" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=darkuser1onion&show_icons=true&locale=en" alt="darkuser1onion" /></p>
+### `01` / who am i?
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=darkuser1onion&" alt="darkuser1onion" /></p>
+Just a guy who refuses to leave things at default settings.
+
+I mess with Gentoo, build custom Linux kernels, experiment with patches and tune hardware until there's barely anything left to squeeze out of it.
+
+I like knowing what's happening under the hood instead of blindly trusting whatever the installer gives me.
+
+### `02` / what i do
+
+- Build and customize Gentoo-based Linux systems.
+- Patch and configure Linux kernels.
+- Experiment with BORE, schedulers and low-level performance tuning.
+- Tweak hardware, drivers, firmware and system configurations.
+- Spend an unreasonable amount of time making computers do things they probably shouldn't.
+
+### `03` / gaming & performance
+
+I also enjoy making Windows work for its FPS.
+
+Cyberpunk 2077, other demanding games, ray tracing — I like pushing graphics hardware hard and getting ridiculous performance out of it.
+
+**More frames. Fewer compromises.**
+
+### `04` / hardware playground
+
+| System | Hardware |
+|---|---|
+| Workstation | Intel Xeon E5-2697A v4 |
+| GPU | AMD Radeon RX 6800 XT |
+| Laptop | ThinkPad Neo 14 |
+| Laptop CPU | AMD Ryzen 7 6800H |
+| Laptop GPU | Radeon 680M |
+
+### `05` / projects
+
+**[linux-gentoo-bore-config](https://github.com/DarkUser1onion/linux-gentoo-bore-config)**
+
+My custom Gentoo + CachyOS + BORE kernel profiles, with configurations for different hardware.
+
+**[linux-gentoo-bore](https://github.com/DarkUser1onion/linux-gentoo-bore)**
+
+An older kernel source snapshot. Kept around for the history.
+
+### `06` / things i mess with
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Intel-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+</p>
+
+---
+
+<p align="center">
+  <i>"Why use defaults when you can spend six hours configuring the same thing?"</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:080D16&height=100&section=footer" width="100%" alt="footer"/>
+</p>

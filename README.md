@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Gentoo enthusiast · Linux tinkerer · Performance freak</b>
+  <b>Gentoo enthusiast · C++ / C# developer · Linux tinkerer · Performance freak</b>
 </p>
 
 ---
@@ -16,27 +16,50 @@
 
 Just a guy who refuses to leave things at default settings.
 
-I mess with Gentoo, build custom Linux kernels, experiment with patches and tune hardware until there's barely anything left to squeeze out of it.
+I mess with Gentoo, build custom Linux kernels, write software in C++ and C#, experiment with hardware and squeeze every last bit of performance out of computers.
 
-I like knowing what's happening under the hood instead of blindly trusting whatever the installer gives me.
+I enjoy both sides of development: getting close to the hardware and building actual applications and tools.
 
 ### `02` / what i do
 
 - Build and customize Gentoo-based Linux systems.
 - Patch and configure Linux kernels.
+- Develop software using C, C++ and C#.
+- Work with the .NET ecosystem and application tooling.
 - Experiment with BORE, schedulers and low-level performance tuning.
 - Tweak hardware, drivers, firmware and system configurations.
 - Spend an unreasonable amount of time making computers do things they probably shouldn't.
 
-### `03` / gaming & performance
+### `03` / coding playground
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white"/>
+  <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white"/>
+</p>
+
+**C / C++**
+- Systems programming
+- Linux kernel and low-level development
+- Hardware and performance-oriented tinkering
+
+**C# / .NET**
+- Application development
+- Windows utilities and tooling
+- Automation and software development
+
+### `04` / gaming & performance
 
 I also enjoy making Windows work for its FPS.
 
-Cyberpunk 2077, other demanding games, ray tracing — I like pushing graphics hardware hard and getting ridiculous performance out of it.
+Cyberpunk 2077, demanding games, ray tracing — I like pushing graphics hardware hard and getting ridiculous performance out of it.
 
 **More frames. Fewer compromises.**
 
-### `04` / hardware playground
+### `05` / hardware playground
 
 | System | Hardware |
 |---|---|
@@ -46,7 +69,7 @@ Cyberpunk 2077, other demanding games, ray tracing — I like pushing graphics h
 | Laptop CPU | AMD Ryzen 7 6800H |
 | Laptop GPU | Radeon 680M |
 
-### `05` / projects
+### `06` / projects
 
 **[linux-gentoo-bore-config](https://github.com/DarkUser1onion/linux-gentoo-bore-config)**
 
@@ -56,15 +79,16 @@ My custom Gentoo + CachyOS + BORE kernel profiles, with configurations for diffe
 
 An older kernel source snapshot. Kept around for the history.
 
-### `06` / things i mess with
+### `07` / things i mess with
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Gentoo-54487A?style=for-the-badge&logo=gentoo&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  <img src="https://img.shields.io/badge/AMD-ED1C24?style=for-the-badge&logo=amd&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Intel-0071C5?style=for-the-badge&logo=intel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-</p>
+- Gentoo Linux & Portage
+- Linux kernel internals
+- BORE scheduler
+- LLVM / Clang
+- UEFI / BIOS
+- .NET ecosystem
+- Hardware optimization
+- Windows gaming performance
 
 ---
 
